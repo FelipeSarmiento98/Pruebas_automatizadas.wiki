@@ -19,7 +19,8 @@
 | F02-E2    | Escenario negativo - Crear publicación sin título  | **Given** que el usuario accede a la sección de publicaciones, **when** intenta crear una entrada de blog sin título, **then** el sistema no debería permitir publicar esta entrada y no debe mostrar el modal de éxito. | Gestionar Publicaciones        | Jhoan Felipe Sarmiento  |
 | F02-E3    | Escenario positivo - Prueba Creación de publicación con contenido en Markdown | **Given** que el usuario accede a la sección de publicaciones, **when** crea una entrada de blog usando contenido en formato Markdown, **then** el sistema muestra correctamente el contenido formateado en la vista previa y la publicación. | Gestionar Publicaciones        | Jhoan Felipe Sarmiento  |
 
-<h3><strong>Pruebas de Regresión Visual</strong></h3><p>Los mismos escenarios se ejecutaron utilizando herramientas para identificar diferencias visuales entre las versiones de la aplicación:</p><ol><li><p><strong>Cypress y BackstopJS</strong>:</p><ul><li>Capturaron pantallas durante la ejecución de los escenarios de prueba.</li><li>Compararon las capturas entre dos versiones diferentes de Ghost (v4.5 y v5.96.1).</li><li>Generaron reportes visuales que destacan los cambios detectados.</li></ul></li><li><p><strong>Kraken y Resemble.js</strong>:</p><ul><li>Capturaron pantallas durante los escenarios de prueba en Kraken.</li><li>Compararon las imágenes utilizando <strong>Resemble.js</strong> para identificar diferencias visuales entre ambas versiones.</li><li>Se generaron reportes HTML con un porcentaje de diferencia visual por cada escenario.</li></ul></li></ol><hr><h2>Detalle de Escenarios en las Herramientas</h2>
+## Pruebas de Regresión Visual
+<p>Los mismos escenarios se ejecutaron utilizando herramientas para identificar diferencias visuales entre las versiones de la aplicación:</p><ol><li><p><strong>Cypress y BackstopJS</strong>:</p><ul><li>Capturaron pantallas durante la ejecución de los escenarios de prueba.</li><li>Compararon las capturas entre dos versiones diferentes de Ghost (v4.5 y v5.96.1).</li><li>Generaron reportes visuales que destacan los cambios detectados.</li></ul></li><li><p><strong>Kraken y Resemble.js</strong>:</p><ul><li>Capturaron pantallas durante los escenarios de prueba en Kraken.</li><li>Compararon las imágenes utilizando <strong>Resemble.js</strong> para identificar diferencias visuales entre ambas versiones.</li><li>Se generaron reportes HTML con un porcentaje de diferencia visual por cada escenario.</li></ul></li></ol><hr><h2>Detalle de Escenarios en las Herramientas</h2>
 Indicador | Herramienta | Propósito
 -- | -- | --
 F01-E1 | Kraken, Cypress | Validar funcionalidad de exportar contenido y generar capturas para regresión visual.
@@ -28,4 +29,13 @@ F02-E1 | Kraken, Cypress | Validar la creación y programación de publicaciones
 F02-E2 | Kraken, Cypress | Validar el comportamiento al intentar crear publicaciones sin título.
 F02-E3 | Kraken, Cypress | Validar la funcionalidad de creación de publicaciones con Markdown y el formato en la vista previa.
 
-<hr><h2>Reportes Generados</h2><h3><strong>Resemble.js</strong></h3><ul><li>Genera reportes en la carpeta <code>resemble-reports/</code> con:<ul><li>Capturas de comparación entre versiones.</li><li>Imágenes de diferencias detectadas.</li><li>Archivo <code>report.html</code> que incluye los resultados.</li></ul></li></ul><h3><strong>BackstopJS</strong></h3><ul><li>Genera reportes en la carpeta <code>backstop_data/html_report/</code> con:<ul><li>Una tabla que detalla las diferencias visuales.</li><li>Acceso a las capturas de referencia, comparación y diferencias.</li></ul></li></ul>
+## Reportes Generados
+
+### **Resemble.js**
+![image](https://github.com/user-attachments/assets/6c67368a-b899-4127-be89-029d16d58a35)
+
+
+### **BackstopJS**
+![image](https://github.com/user-attachments/assets/0774c114-71ae-40c3-bddd-bfd1a579b61b)
+
+
