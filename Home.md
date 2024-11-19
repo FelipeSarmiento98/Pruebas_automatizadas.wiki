@@ -1,10 +1,5 @@
 # Pruebas Automatizadas Wiki
 
-Enlace Documento Estrategia Presupuesto 1: https://uniandes-my.sharepoint.com/:w:/g/personal/jf_sarmiento23_uniandes_edu_co/EVTV7-LGynRGsywZRO7NjRgBQtBBgjig3KRZMGLcl5Z0Yw?e=eXPx3z
-
-Enlace Documento Estrategia Presupuesto 2: https://uniandes-my.sharepoint.com/:w:/g/personal/jf_sarmiento23_uniandes_edu_co/EXjglshVed9Dhmym-5O8eZABqDykkc_oKK-jtJHrVaZpLg?e=1Y46oj
-
-
 ## Funcionalidades
 
 | Funcionalidad              | Descripción                                                                                     | Escenarios de Prueba       |
