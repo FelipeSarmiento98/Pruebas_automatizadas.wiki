@@ -7,4 +7,4 @@
 6. **Automatización robusta:** Incluye soporte para múltiples resoluciones y configuraciones avanzadas, como selecciones específicas de áreas.
 
 **Contras:**
-1. **Limitaciones con proyectos grandes:** Puede volverse más lento al manejar grandes conjuntos de datos o pruebas.
+1. **Limitaciones** Puede volverse más lento al manejar varios pasos en las pruebas.
