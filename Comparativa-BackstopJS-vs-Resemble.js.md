@@ -7,5 +7,4 @@
 | **Manejo de imágenes**              | Automático, organizado por referencia y prueba.                               | Requiere procesamiento adicional para organizar las imágenes tomadas por Kraken. |
 | **Umbral configurable**             | Permite ajustar la sensibilidad para aprobar/rechazar pruebas.                | No tiene umbral integrado.                                    |
 | **Generación de reportes**          | Reporte HTML preformateado con opciones visuales avanzadas (slider).           | Necesita construir el HTML manualmente.                       |
-| **Flexibilidad**                    | Ideal para flujos estandarizados de CI/CD.                                     | Excelente para flujos personalizados y específicos.           |
-| **Velocidad de ejecución**          | Puede ser más lento en proyectos grandes.                                      | Ligero y rápido para comparaciones puntuales.                 |
+| **Velocidad de ejecución**          | Puede ser más lento en proyectos con muchos escenarios de pruebas o pasos en cada una de ellas.                                      | Ligero y rápido para comparaciones puntuales.                 |
