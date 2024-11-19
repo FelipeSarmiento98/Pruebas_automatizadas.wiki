@@ -21,13 +21,15 @@
 
 ## Pruebas de Regresión Visual
 <p>Los mismos escenarios se ejecutaron utilizando herramientas para identificar diferencias visuales entre las versiones de la aplicación:</p><ol><li><p><strong>Cypress y BackstopJS</strong>:</p><ul><li>Capturaron pantallas durante la ejecución de los escenarios de prueba.</li><li>Compararon las capturas entre dos versiones diferentes de Ghost (v4.5 y v5.96.1).</li><li>Generaron reportes visuales que destacan los cambios detectados.</li></ul></li><li><p><strong>Kraken y Resemble.js</strong>:</p><ul><li>Capturaron pantallas durante los escenarios de prueba en Kraken.</li><li>Compararon las imágenes utilizando <strong>Resemble.js</strong> para identificar diferencias visuales entre ambas versiones.</li><li>Se generaron reportes HTML con un porcentaje de diferencia visual por cada escenario.</li></ul></li></ol><hr><h2>Detalle de Escenarios en las Herramientas</h2>
-Indicador | Herramienta | Propósito
--- | -- | --
-F01-E1 | Kraken, Cypress | Validar funcionalidad de exportar contenido y generar capturas para regresión visual.
-F01-E2 | Kraken, Cypress | Validar funcionalidad al manejar archivos inválidos durante la importación.
-F02-E1 | Kraken, Cypress | Validar la creación y programación de publicaciones y capturar diferencias visuales.
-F02-E2 | Kraken, Cypress | Validar el comportamiento al intentar crear publicaciones sin título.
-F02-E3 | Kraken, Cypress | Validar la funcionalidad de creación de publicaciones con Markdown y el formato en la vista previa.
+
+| **Indicador** | **Herramienta**       | **Propósito**                                                                                  |
+|---------------|-----------------------|----------------------------------------------------------------------------------------------|
+| **F01-E1**    | Kraken, Cypress       | Validar funcionalidad de exportar contenido y generar capturas para regresión visual.       |
+| **F01-E2**    | Kraken, Cypress       | Validar funcionalidad al manejar archivos inválidos durante la importación.                |
+| **F02-E1**    | Kraken, Cypress       | Validar la creación y programación de publicaciones y capturar diferencias visuales.       |
+| **F02-E2**    | Kraken, Cypress       | Validar el comportamiento al intentar crear publicaciones sin título.                      |
+| **F02-E3**    | Kraken, Cypress       | Validar la funcionalidad de creación de publicaciones con Markdown y el formato en la vista previa. |
+
 
 ## Reportes Generados
 
@@ -36,6 +38,6 @@ F02-E3 | Kraken, Cypress | Validar la funcionalidad de creación de publicacione
 
 
 ### **BackstopJS**
-![image](https://github.com/user-attachments/assets/0774c114-71ae-40c3-bddd-bfd1a579b61b)
+![image](https://github.com/user-attachments/assets/a5b41238-772b-47ac-a6b7-f1c7e5f5c6b6)
 
 
