@@ -50,5 +50,26 @@
 - [Video](https://youtu.be/XXANj51JxD0)
 
 
+# Escenarios de Prueba Semana 7 - Generación de Datos
+
+| Indicador | Nombre de la Prueba | Descripción | Funcionalidad | Responsable |
+|-----------|---------------------|-------------|---------------|-------------|
+| F01-E1    | Escenario positivo - Exportar contenido | Given que el usuario accede a la sección de exportación, when elige exportar, then genera un respaldo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E2    | Escenario negativo - Importar archivo inválido | Given que el usuario intenta importar un archivo inválido, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F02-E1    | Escenario negativo - Crear publicación sin título | Given que el usuario accede a publicaciones, when intenta crear sin título, then no permite publicarlo. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E2    | Escenario positivo - Crear publicación en Markdown | Given que el usuario accede a publicaciones, when crea con Markdown, then el contenido se renderiza. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E3    | Escenario positivo - Programar publicación | Given que el usuario accede a publicaciones, when programa una entrada, then se guarda y programa. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F03-E1    | Escenario positivo - Crear tag con datos a priori | Given que el usuario accede a Tags, when crea con datos conocidos, then el tag es creado exitosamente. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F03-E2    | Escenario positivo - Crear tag con datos pseudoaleatorios | Given que accede a Tags, when crea con datos pseudoaleatorios, then se valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F03-E3    | Escenario positivo - Crear tag con datos aleatorios | Given que accede a Tags, when crea con datos generados aleatoriamente, then se valida su creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F04-E1    | Escenario positivo - Cambiar color con datos a priori | Given que el usuario accede a un tag, when cambia su color con datos estáticos, then se guarda el cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
+| F04-E2    | Escenario positivo - Cambiar color con datos pseudoaleatorios | Given que el usuario accede a un tag, when cambia su color usando datos pseudoaleatorios, then valida el cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
+| F04-E3    | Escenario positivo - Cambiar color con datos aleatorios | Given que accede a un tag, when cambia el color con datos generados aleatoriamente, then valida su cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
+| F05-E1    | Escenario positivo - Crear página con datos a priori | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos estáticos, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
+| F05-E2    | Escenario positivo - Crear página con datos pseudoaleatorios | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos pseudoaleatorios, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
+| F05-E3    | Escenario positivo - Crear página con datos aleatorios | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos aleatorios, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
+
+
+
 
 
