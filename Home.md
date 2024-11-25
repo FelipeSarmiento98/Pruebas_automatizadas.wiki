@@ -54,20 +54,25 @@
 
 | Indicador | Nombre de la Prueba | Descripción | Funcionalidad | Responsable |
 |-----------|---------------------|-------------|---------------|-------------|
-| F01-E1    | Escenario positivo - Exportar contenido | Given que el usuario accede a la sección de exportación, when elige exportar, then genera un respaldo. | Importar / Exportar | Jhoan Felipe Sarmiento |
-| F01-E2    | Escenario negativo - Importar archivo inválido | Given que el usuario intenta importar un archivo inválido, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
-| F02-E1    | Escenario negativo - Crear publicación sin título | Given que el usuario accede a publicaciones, when intenta crear sin título, then no permite publicarlo. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
-| F02-E2    | Escenario positivo - Crear publicación en Markdown | Given que el usuario accede a publicaciones, when crea con Markdown, then el contenido se renderiza. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
-| F02-E3    | Escenario positivo - Programar publicación | Given que el usuario accede a publicaciones, when programa una entrada, then se guarda y programa. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
-| F03-E1    | Escenario positivo - Crear tag con datos a priori | Given que el usuario accede a Tags, when crea con datos conocidos, then el tag es creado exitosamente. | Gestionar Tags | Jhoan Felipe Sarmiento |
-| F03-E2    | Escenario positivo - Crear tag con datos pseudoaleatorios | Given que accede a Tags, when crea con datos pseudoaleatorios, then se valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
-| F03-E3    | Escenario positivo - Crear tag con datos aleatorios | Given que accede a Tags, when crea con datos generados aleatoriamente, then se valida su creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
-| F04-E1    | Escenario positivo - Cambiar color con datos a priori | Given que el usuario accede a un tag, when cambia su color con datos estáticos, then se guarda el cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
-| F04-E2    | Escenario positivo - Cambiar color con datos pseudoaleatorios | Given que el usuario accede a un tag, when cambia su color usando datos pseudoaleatorios, then valida el cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
-| F04-E3    | Escenario positivo - Cambiar color con datos aleatorios | Given que accede a un tag, when cambia el color con datos generados aleatoriamente, then valida su cambio. | Personalización de Tags | Jhoan Felipe Sarmiento |
-| F05-E1    | Escenario positivo - Crear página con datos a priori | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos estáticos, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
-| F05-E2    | Escenario positivo - Crear página con datos pseudoaleatorios | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos pseudoaleatorios, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
-| F05-E3    | Escenario positivo - Crear página con datos aleatorios | Given que el usuario accede a la sección de páginas, when crea una nueva página con datos aleatorios, then se valida su creación. | Crear Página | Jhoan Felipe Sarmiento |
+| F01-E1    | Escenario positivo - Exportar contenido (a-priori) | Given que el usuario accede a la sección de exportación, when elige exportar con datos estáticos, then genera un respaldo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E2    | Escenario negativo - Importar archivo inválido (pseudo) | Given que accede a importación, when importa un archivo generado con datos pseudoaleatorios, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E3    | Escenario negativo - Exportar contenido (random) | Given que accede a exportación, when genera datos aleatorios para exportar, then valida el respaldo generado. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E4    | Escenario negativo - Importar archivo inválido (a-priori) | Given que intenta importar un archivo inválido conocido, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E5    | Escenario negativo - Importar archivo inválido (pseudo) | Given que intenta importar datos pseudoaleatorios en un archivo, when selecciona el archivo, then rechaza la operación. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F01-E6    | Escenario negativo - Importar archivo inválido (random) | Given que intenta importar un archivo inválido generado aleatoriamente, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
+| F02-E1    | Escenario negativo - Crear publicación invalida (a-priori) | Given que accede a publicaciones, when intenta crear sin título usando datos estáticos, then no permite publicarlo. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E2    | Escenario negativo - Crear publicación invalida (pseudo) |  Given que accede a publicaciones, when intenta crear sin título usando datos pseudoaleatorios, then no permite publicarlo., then el contenido se renderiza. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E3    | Escenario negativo - Crear publicación invalida (random) | Given que intenta crear una publicación con datos aleatorios y sin título, when intenta guardarlo, then valida el error. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E4    | Escenario positivo - Crear publicación en Markdown (a-priori) | Given que accede a publicaciones, when crea con Markdown estático, then valida que se renderiza correctamente. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E5    | Escenario positivo - Crear publicación en Markdown (pseudo) | Given que accede a publicaciones, when crea usando datos pseudoaleatorios en Markdown, then el contenido se renderiza correctamente. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E6    | Escenario positivo - Crear publicación en Markdown (random) | Given que accede a publicaciones, when crea con datos Markdown completamente aleatorios, then valida la creación y renderización. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E7    | Escenario positivo - Programar publicación (a-priori) | Given que accede a publicaciones, when programa una publicación con datos estáticos, then se guarda correctamente. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E8    | Escenario positivo - Programar publicación (pseudo) | Given que accede a publicaciones, when programa una publicación con datos pseudoaleatorios, then valida la programación. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E9    | Escenario positivo - Programar publicación (random) | Given que accede a publicaciones, when programa una publicación con datos generados aleatoriamente, then valida la programación. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F03-E1    | Escenario positivo - Crear tag (a-priori) | Given que accede a Tags, when crea con datos conocidos, then valida la creación del tag. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F03-E2    | Escenario positivo - Crear tag (pseudoaleatorios) | Given que accede a Tags, when crea con datos pseudoaleatorios, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F03-E3    | Escenario positivo - Crear tag (random) | Given que accede a Tags, when crea con datos generados aleatoriamente, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
+
 
 
 
