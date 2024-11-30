@@ -1,6 +1,7 @@
 # Pruebas Automatizadas Wiki
 
 ## Funcionalidades
+[inventario-pruebas-exploratorias.xlsx](https://github.com/user-attachments/files/17967341/inventario-pruebas-exploratorias.xlsx)
 
 | Funcionalidad              | Descripción                                                                                     | Escenarios de Prueba       |
 |----------------------------|-------------------------------------------------------------------------------------------------|----------------------------|
