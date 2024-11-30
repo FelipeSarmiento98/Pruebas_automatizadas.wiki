@@ -1,7 +1,9 @@
 # Pruebas Automatizadas Wiki
 
-## Funcionalidades
+## Inventario de pruebas manuales 
 [inventario-pruebas-exploratorias.xlsx](https://github.com/user-attachments/files/17967341/inventario-pruebas-exploratorias.xlsx)
+## Funcionalidades
+
 
 | Funcionalidad              | Descripción                                                                                     | Escenarios de Prueba       |
 |----------------------------|-------------------------------------------------------------------------------------------------|----------------------------|
