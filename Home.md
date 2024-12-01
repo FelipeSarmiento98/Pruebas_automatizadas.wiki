@@ -53,7 +53,7 @@
 - [Video](https://youtu.be/XXANj51JxD0)
 
 
-# Escenarios Estrategia de Generación de Datos
+# Escenarios Estrategia de Validación de Datos
 
 | Indicador | Nombre de la Prueba | Descripción | Funcionalidad | Responsable |
 |-----------|---------------------|-------------|---------------|-------------|
