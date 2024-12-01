@@ -76,7 +76,6 @@
 | F03-E2    | Escenario positivo - Crear tag (pseudoaleatorios) | Given que accede a Tags, when crea con datos pseudoaleatorios, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
 | F03-E3    | Escenario positivo - Crear tag (random) | Given que accede a Tags, when crea con datos generados aleatoriamente, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
 
-# Detalles de las Estrategias Aplicadas
 
 **Datos A-Priori:**
 En escenarios como F01-E1, F02-E4, F02-E7, F03-E1, se emplean datos estáticos predeterminados para validar funcionalidades fundamentales y asegurar la consistencia del sistema bajo condiciones controladas.
