@@ -81,10 +81,10 @@
 
 
 **Datos A-Priori:**
-En escenarios como F01-E1, F02-E4, F02-E7, F03-E1, se emplean datos estáticos predeterminados para validar funcionalidades fundamentales y asegurar la consistencia del sistema bajo condiciones controladas.
+En escenarios como F01-E1, F02-E4, F02-E7, F03-E1, F04-E1, se emplean datos estáticos predeterminados para validar funcionalidades fundamentales y asegurar la consistencia del sistema bajo condiciones controladas.
 
 **Datos Pseudoaleatorios Dinámicos:**
-En F01-E2, F02-E2, F02-E5, F03-E2, se genera contenido pseudoaleatorio utilizando reglas específicas, como títulos o tags con combinaciones controladas. Este enfoque explora diferentes configuraciones pero bajo ciertas restricciones predefinidas, lo que ayuda a verificar la robustez del sistema con datos intermedios.
+En F01-E2, F02-E2, F02-E5, F03-E2,F04-E2, se genera contenido pseudoaleatorio utilizando reglas específicas, como títulos o tags con combinaciones controladas. Este enfoque explora diferentes configuraciones pero bajo ciertas restricciones predefinidas, lo que ayuda a verificar la robustez del sistema con datos intermedios.
 
 **Datos Aleatorios (Random):**
-En F01-E3, F02-E3, F02-E6, F02-E9, F03-E3, se generan entradas completamente aleatorias para probar la capacidad del sistema de manejar situaciones no previstas, simulando un entorno más impredecible y validando la capacidad de respuesta ante datos completamente nuevos.
+En F01-E3, F02-E3, F02-E6, F02-E9, F03-E3,F04-E3 se generan entradas completamente aleatorias para probar la capacidad del sistema de manejar situaciones no previstas, simulando un entorno más impredecible y validando la capacidad de respuesta ante datos completamente nuevos.
