@@ -37,7 +37,7 @@ Para los escenarios de prueba, se implementaron tres estrategias clave de genera
 
 - Reproducibilidad media: Aunque los datos siguen un conjunto de reglas predefinidas, las combinaciones cambian entre ejecuciones, lo que proporciona una mayor cobertura sin perder control sobre los resultados.
 
-# Escenario Aleatorio (Generación Aleatoria Completa)
+# Escenario Aleatorio (Generación Aleatoria)
 
 **Estrategia:** En este enfoque, se generan datos completamente aleatorios en cada ejecución, sin ningún tipo de restricción predefinida. Esto se utiliza para simular situaciones del mundo real y probar la robustez del sistema bajo condiciones completamente impredecibles.
 
