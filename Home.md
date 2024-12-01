@@ -45,7 +45,8 @@
 
 ## Documento de Estrategia
 
-- [Estrategia de pruebas presupuesto Final.docx](https://github.com/user-attachments/files/17967780/Estrategia.de.pruebas.presupuesto.Final.docx)
+- [Estrategia.de.pruebas.presupuesto.Final.docx](https://github.com/user-attachments/files/17967807/Estrategia.de.pruebas.presupuesto.Final.docx)
+
 
 
 ## Enlace a Video
