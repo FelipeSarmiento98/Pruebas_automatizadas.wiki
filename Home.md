@@ -51,7 +51,7 @@
 
 ## Enlace a Video
 
-- [Video](https://youtu.be/XXANj51JxD0)
+- [Video](https://youtu.be/N7-8ridPJ5o)
 
 
 # Escenarios Estrategia de Validación de Datos
