@@ -75,6 +75,9 @@
 | F03-E1    | Escenario positivo - Crear tag (a-priori) | Given que accede a Tags, when crea con datos conocidos, then valida la creación del tag. | Gestionar Tags | Jhoan Felipe Sarmiento |
 | F03-E2    | Escenario positivo - Crear tag (pseudoaleatorios) | Given que accede a Tags, when crea con datos pseudoaleatorios, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
 | F03-E3    | Escenario positivo - Crear tag (random) | Given que accede a Tags, when crea con datos generados aleatoriamente, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
+| F04-E1    | Escenario positivo - Asignar rol (a-priori)       | Given que accede a Settings > Staff, when selecciona un usuario y asigna un rol predefinido, then valida el rol. | Gestión de Roles       | Jhoan Felipe Sarmiento   |
+| F04-E2    | Escenario positivo - Asignar rol (pseudoaleatorio) | Given que accede a Settings > Staff, when selecciona un usuario y asigna un rol pseudoaleatorio, then valida el rol. | Gestión de Roles       | Jhoan Felipe Sarmiento   |
+| F04-E3    | Escenario positivo - Asignar rol (random)         | Given que accede a Settings > Staff, when selecciona un usuario y asigna un rol generado aleatoriamente, then valida el rol. | Gestión de Roles       | Jhoan Felipe Sarmiento   |
 
 
 **Datos A-Priori:**
