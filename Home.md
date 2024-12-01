@@ -53,7 +53,7 @@
 - [Video](https://youtu.be/XXANj51JxD0)
 
 
-# Escenarios de Prueba Semana 7 - Generación de Datos
+# Escenarios Estrategia de Generación de Datos
 
 | Indicador | Nombre de la Prueba | Descripción | Funcionalidad | Responsable |
 |-----------|---------------------|-------------|---------------|-------------|
@@ -63,9 +63,9 @@
 | F01-E4    | Escenario negativo - Importar archivo inválido (a-priori) | Given que intenta importar un archivo inválido conocido, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
 | F01-E5    | Escenario negativo - Importar archivo inválido (pseudo) | Given que intenta importar datos pseudoaleatorios en un archivo, when selecciona el archivo, then rechaza la operación. | Importar / Exportar | Jhoan Felipe Sarmiento |
 | F01-E6    | Escenario negativo - Importar archivo inválido (random) | Given que intenta importar un archivo inválido generado aleatoriamente, when lo selecciona, then rechaza el archivo. | Importar / Exportar | Jhoan Felipe Sarmiento |
-| F02-E1    | Escenario negativo - Crear publicación invalida (a-priori) | Given que accede a publicaciones, when intenta crear sin título usando datos estáticos, then no permite publicarlo. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
-| F02-E2    | Escenario negativo - Crear publicación invalida (pseudo) |  Given que accede a publicaciones, when intenta crear sin título usando datos pseudoaleatorios, then no permite publicarlo., then el contenido se renderiza. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
-| F02-E3    | Escenario negativo - Crear publicación invalida (random) | Given que intenta crear una publicación con datos aleatorios y sin título, when intenta guardarlo, then valida el error. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E1    | Escenario negativo - Crear publicación inválida (a-priori) | Given que accede a publicaciones, when intenta crear sin título usando datos estáticos, then no permite publicarlo. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E2    | Escenario negativo - Crear publicación inválida (pseudo) | Given que accede a publicaciones, when intenta crear sin título usando datos pseudoaleatorios, then no permite publicarlo, then el contenido se renderiza. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
+| F02-E3    | Escenario negativo - Crear publicación inválida (random) | Given que intenta crear una publicación con datos aleatorios y sin título, when intenta guardarlo, then valida el error. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
 | F02-E4    | Escenario positivo - Crear publicación en Markdown (a-priori) | Given que accede a publicaciones, when crea con Markdown estático, then valida que se renderiza correctamente. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
 | F02-E5    | Escenario positivo - Crear publicación en Markdown (pseudo) | Given que accede a publicaciones, when crea usando datos pseudoaleatorios en Markdown, then el contenido se renderiza correctamente. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
 | F02-E6    | Escenario positivo - Crear publicación en Markdown (random) | Given que accede a publicaciones, when crea con datos Markdown completamente aleatorios, then valida la creación y renderización. | Gestionar Publicaciones | Jhoan Felipe Sarmiento |
@@ -76,8 +76,13 @@
 | F03-E2    | Escenario positivo - Crear tag (pseudoaleatorios) | Given que accede a Tags, when crea con datos pseudoaleatorios, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
 | F03-E3    | Escenario positivo - Crear tag (random) | Given que accede a Tags, when crea con datos generados aleatoriamente, then valida la creación. | Gestionar Tags | Jhoan Felipe Sarmiento |
 
+# Detalles de las Estrategias Aplicadas
 
+**Datos A-Priori:**
+En escenarios como F01-E1, F02-E4, F02-E7, F03-E1, se emplean datos estáticos predeterminados para validar funcionalidades fundamentales y asegurar la consistencia del sistema bajo condiciones controladas.
 
+**Datos Pseudoaleatorios Dinámicos:**
+En F01-E2, F02-E2, F02-E5, F03-E2, se genera contenido pseudoaleatorio utilizando reglas específicas, como títulos o tags con combinaciones controladas. Este enfoque explora diferentes configuraciones pero bajo ciertas restricciones predefinidas, lo que ayuda a verificar la robustez del sistema con datos intermedios.
 
-
-
+**Datos Aleatorios (Random):**
+En F01-E3, F02-E3, F02-E6, F02-E9, F03-E3, se generan entradas completamente aleatorias para probar la capacidad del sistema de manejar situaciones no previstas, simulando un entorno más impredecible y validando la capacidad de respuesta ante datos completamente nuevos.
