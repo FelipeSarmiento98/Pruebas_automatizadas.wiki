@@ -1,4 +1,4 @@
-# Estrategias de Generación de Datos en Escenarios de Prueba
+# Estrategia de Validación de datos
 
 Para los escenarios de prueba, se implementaron tres estrategias clave de generación de datos: a-priori, pseudoaleatorio dinámico y aleatorio completo, asegurando una cobertura amplia y diversa en las pruebas realizadas. Estas estrategias se integraron de la siguiente manera, evidenciando su implementación, diferencias y cómo los slugs y oráculos jugaron un rol importante en cada caso:
 
