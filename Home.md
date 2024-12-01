@@ -43,10 +43,10 @@
 ### **BackstopJS**
 ![image](https://github.com/user-attachments/assets/a5b41238-772b-47ac-a6b7-f1c7e5f5c6b6)
 
-## Documentos de Estrategias
+## Documento de Estrategia
 
-- [Estrategia Presupuesto 1](https://uniandes-my.sharepoint.com/:w:/g/personal/jf_sarmiento23_uniandes_edu_co/EVTV7-LGynRGsywZRO7NjRgBQtBBgjig3KRZMGLcl5Z0Yw?e=eXPx3z)
-- [Estrategia Presupuesto 2](https://uniandes-my.sharepoint.com/:w:/g/personal/jf_sarmiento23_uniandes_edu_co/EXjglshVed9Dhmym-5O8eZABqDykkc_oKK-jtJHrVaZpLg?e=1Y46oj)
+- [Estrategia de pruebas presupuesto Final.docx](https://github.com/user-attachments/files/17967780/Estrategia.de.pruebas.presupuesto.Final.docx)
+
 
 ## Enlace a Video
 
